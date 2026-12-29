@@ -1,9 +1,10 @@
 {
-  "versao": "1.10.1",
-  "arquivo": "1.10.1/RNEC_Painel_Setup.exe",
-  "sha256": "a5cdbd8e94cf28cdb1ffb01b0a39e105b0d9b8f196604d1efaf0f02d90dd2aa3",
-  "tamanho": 2909696,
+  "versao": "1.10.2",
+  "arquivo": "1.10.2/RNEC_Painel_Setup.exe",
+  "sha256": "e0233e9859a304ee8abf52024c0a79979b392514384f630baf5cad58c5ab44dc",
+  "tamanho": 2910208,
   "novidades": [
-    "Versão de teste do botão Atualizar agora: só o número da versão muda em relação à 1.10.0."
+    "Cotações depois de atualizar ou reiniciar: o gráfico que abria antes de o MetaTrader 5 se conectar ficava parado; agora recarrega e volta a receber cotações sozinho.",
+    "Contrato vencido: gráficos novos abrem no contrato atual, e um layout salvo num contrato vencido (ex.: WINZ26) passa para o atual."
   ]
 }
