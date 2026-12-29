@@ -1,11 +1,9 @@
 {
-  "versao": "1.10.0",
-  "arquivo": "1.10.0/RNEC_Painel_Setup.exe",
-  "sha256": "2218dc18139286d4b5b6eefffe25793efddbcd03e3bafac70069c133234a45bb",
+  "versao": "1.10.1",
+  "arquivo": "1.10.1/RNEC_Painel_Setup.exe",
+  "sha256": "a5cdbd8e94cf28cdb1ffb01b0a39e105b0d9b8f196604d1efaf0f02d90dd2aa3",
   "tamanho": 2909696,
   "novidades": [
-    "Verificar atualizações: o painel avisa quando há versão nova (ao abrir, a cada 6 h e em Ajuda > Verificar atualizações).",
-    "Atualizar agora: um clique baixa o instalador, instala nos mesmos MetaTrader 5 e reinicia o painel. Automações ligadas são interrompidas durante a atualização.",
-    "Esta versão precisa ser instalada à mão; as próximas chegam pelo aviso no painel."
+    "Versão de teste do botão Atualizar agora: só o número da versão muda em relação à 1.10.0."
   ]
 }
