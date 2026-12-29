@@ -1,10 +1,13 @@
 {
-  "versao": "1.10.3",
-  "arquivo": "1.10.3/RNEC_Painel_Setup.exe",
-  "sha256": "38ce8e312aef7276d01611892e3326ed888fa2c9bac01e6dc4817a3201462099",
-  "tamanho": 2911232,
+  "versao": "1.12.0",
+  "arquivo": "1.12.0/RNEC_Painel_Setup.exe",
+  "sha256": "1e993ac245b78c7207f437fbbf8d936da4bde926e53cbdd0cf022688ebd1db00",
+  "tamanho": 2927616,
   "novidades": [
-    "Aviso de atualização mais rápido: o painel procura versão nova a cada 10 minutos (antes, 6 horas) e quando é aberto.",
-    "Ícone amarelo ao lado da versão, na barra de baixo, enquanto houver versão nova; clique nele para atualizar."
+    "Atenção, liberação por conta: o painel passa a funcionar só nas contas MetaTrader 5 cadastradas em rnecindicadores.com.br, em Meu Perfil > Painel MT5 (uma real e uma demo), nos planos Drive MetaTrader 5 + Nelogica e Drive Códigos Fonte. Cadastre a sua antes de atualizar.",
+    "Replay desde maio de 2025 em WIN e WDO, com os pregões publicados (precisa de internet).",
+    "Indicadores novos: Wyckoff e Ondas de Elliott.",
+    "Chart Trading: nova aba AutoTrade.",
+    "Visual: textos de indicadores no gráfico não se sobrepõem, e os itens com cadeado do menu ficam alinhados à esquerda."
   ]
 }
