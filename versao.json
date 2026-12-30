@@ -1,10 +1,9 @@
 {
-  "versao": "1.13.2",
-  "arquivo": "1.13.2/RNEC_Painel_Setup.exe",
-  "sha256": "ab00f076012aad1d4acc4632a060c3f89f603be0cab08a59eb9b29e924599ede",
+  "versao": "1.13.3",
+  "arquivo": "1.13.3/RNEC_Painel_Setup.exe",
+  "sha256": "0701571f077b826d14235c1c99c5c162c3c8d17d6d504faf3c331c7c6c2f85e8",
   "tamanho": 2940928,
   "novidades": [
-    "Versão consolidada: tudo o que saiu até a 1.13.1, sem mudança de funções.",
-    "Atenção, liberação por conta (desde a 1.11.0): o painel funciona só nas contas MetaTrader 5 cadastradas em rnecindicadores.com.br, em Meu Perfil > Painel MT5 (uma real e uma demo), nos planos Drive MetaTrader 5 + Nelogica e Drive Códigos Fonte. Cadastre a sua antes de atualizar."
+    "Janela de liberação: agora com a logo do RNEC Trade Terminal."
   ]
 }
