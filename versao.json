@@ -1,13 +1,12 @@
 {
-  "versao": "1.12.0",
-  "arquivo": "1.12.0/RNEC_Painel_Setup.exe",
-  "sha256": "1e993ac245b78c7207f437fbbf8d936da4bde926e53cbdd0cf022688ebd1db00",
-  "tamanho": 2927616,
+  "versao": "1.13.1",
+  "arquivo": "1.13.1/RNEC_Painel_Setup.exe",
+  "sha256": "96571fca54aebc9f1cf190bdbc6915a8efbab50c0e4573db72bdfe2f917fafe2",
+  "tamanho": 2898432,
   "novidades": [
-    "Atenção, liberação por conta: o painel passa a funcionar só nas contas MetaTrader 5 cadastradas em rnecindicadores.com.br, em Meu Perfil > Painel MT5 (uma real e uma demo), nos planos Drive MetaTrader 5 + Nelogica e Drive Códigos Fonte. Cadastre a sua antes de atualizar.",
-    "Replay desde maio de 2025 em WIN e WDO, com os pregões publicados (precisa de internet).",
-    "Indicadores novos: Wyckoff e Ondas de Elliott.",
-    "Chart Trading: nova aba AutoTrade.",
-    "Visual: textos de indicadores no gráfico não se sobrepõem, e os itens com cadeado do menu ficam alinhados à esquerda."
+    "Resultado das posições abertas (etiquetas do gráfico e janela de posições): atualiza a cada 1 segundo, inclusive na conta Simulação, que antes ficava parada no valor da última ordem.",
+    "Procura por versão nova em horários fixos: ao abrir o painel e às 04:00, 08:00, 09:00, 12:00, 14:00, 16:00, 19:00, 22:00 e 23:00 (relógio do computador), no lugar de a cada 10 minutos.",
+    "Indicadores novos: Padrões Gráficos (Price Action) e Ranges de Acumulação, e opção de ocultar os nomes das figuras.",
+    "Automação nova: Ranges de Acumulação. Nasce desligada; no backtest com os ajustes padrão deu prejuízo."
   ]
 }
