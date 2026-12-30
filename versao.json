@@ -1,12 +1,10 @@
 {
-  "versao": "1.13.1",
-  "arquivo": "1.13.1/RNEC_Painel_Setup.exe",
-  "sha256": "96571fca54aebc9f1cf190bdbc6915a8efbab50c0e4573db72bdfe2f917fafe2",
-  "tamanho": 2898432,
+  "versao": "1.13.2",
+  "arquivo": "1.13.2/RNEC_Painel_Setup.exe",
+  "sha256": "ab00f076012aad1d4acc4632a060c3f89f603be0cab08a59eb9b29e924599ede",
+  "tamanho": 2940928,
   "novidades": [
-    "Resultado das posições abertas (etiquetas do gráfico e janela de posições): atualiza a cada 1 segundo, inclusive na conta Simulação, que antes ficava parada no valor da última ordem.",
-    "Procura por versão nova em horários fixos: ao abrir o painel e às 04:00, 08:00, 09:00, 12:00, 14:00, 16:00, 19:00, 22:00 e 23:00 (relógio do computador), no lugar de a cada 10 minutos.",
-    "Indicadores novos: Padrões Gráficos (Price Action) e Ranges de Acumulação, e opção de ocultar os nomes das figuras.",
-    "Automação nova: Ranges de Acumulação. Nasce desligada; no backtest com os ajustes padrão deu prejuízo."
+    "Versão consolidada: tudo o que saiu até a 1.13.1, sem mudança de funções.",
+    "Atenção, liberação por conta (desde a 1.11.0): o painel funciona só nas contas MetaTrader 5 cadastradas em rnecindicadores.com.br, em Meu Perfil > Painel MT5 (uma real e uma demo), nos planos Drive MetaTrader 5 + Nelogica e Drive Códigos Fonte. Cadastre a sua antes de atualizar."
   ]
 }
